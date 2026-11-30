@@ -2018,5 +2018,51 @@
         }
       ]
     }
+  },
+  {
+    "id": "auto-f1d1bbfdf2bf0ff3",
+    "topic_ja": "日本の冬を快適に過ごすパーソナル暖房器具の選び方と最新トレンド",
+    "title": "ဂျပန်နိုင်ငံ၏ဆောင်းရာသီတွင် သက်တောင့်သက်သာနေနိုင်ရန် တစ်ကိုယ်ရေအပူပေးစက်များ ရွေးချယ်ခြင်းနှင့် နောက်ဆုံးပေါ်ခေတ်ရေစီးကြောင်းများ",
+    "published_at": "2026-11-30T02:08:31.508102+00:00",
+    "article_url": "https://blog.hatena.ne.jp/m15obayasi/myanmar-japan-info.hatenablog.com/atom/entry/14729835035346212457",
+    "sources": [
+      {
+        "title": "「パーソナル暖房」の最新トレンド　コンパクト・ハイパワー・お手入れ簡単",
+        "url": "https://www.watch.impress.co.jp/docs/topic/2159520.html"
+      },
+      {
+        "title": "シャオミ初イヤーカフイヤフォン、年末の掃除用品　編集部：佐々木【ブラックフライデーほしいもの】",
+        "url": "https://www.watch.impress.co.jp/docs/news/2160068.html"
+      }
+    ],
+    "topic": {
+      "id": "auto-f1d1bbfdf2bf0ff3",
+      "title_ja": "日本の冬を快適に過ごすパーソナル暖房器具の選び方と最新トレンド",
+      "keywords": [
+        "パーソナル暖房",
+        "暖房器具",
+        "電気ストーブ",
+        "パネルヒーター",
+        "節電"
+      ],
+      "generated": true,
+      "kind": "lifestyle",
+      "sources": [
+        {
+          "title": "「パーソナル暖房」の最新トレンド　コンパクト・ハイパワー・お手入れ簡単",
+          "url": "https://www.watch.impress.co.jp/docs/topic/2159520.html",
+          "published": "2026-11-29T23:20:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-11-30T02:07:47.000899+00:00"
+        },
+        {
+          "title": "シャオミ初イヤーカフイヤフォン、年末の掃除用品　編集部：佐々木【ブラックフライデーほしいもの】",
+          "url": "https://www.watch.impress.co.jp/docs/news/2160068.html",
+          "published": "2026-11-29T09:30:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-11-30T02:07:47.084616+00:00"
+        }
+      ]
+    }
   }
 ]
