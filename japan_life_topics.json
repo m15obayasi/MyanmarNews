@@ -2064,5 +2064,62 @@
         }
       ]
     }
+  },
+  {
+    "id": "auto-b271b19224f98dcc",
+    "topic_ja": "日本の年末年始のお得な買い物：福袋の選び方と注目商品（2027年版）",
+    "title": "ဂျပန်နှစ်သစ်ကူး အထူးစျေးဝယ်ခြင်း- ကံထူးရှင်အိတ် (ဖုကုဘုကုရို) ရွေးချယ်နည်းနှင့် ၂၀၂၇ ခုနှစ်အတွက် ထင်ရှားသည့် ကုန်ပစ္စည်းများ",
+    "published_at": "2026-12-01T02:10:37.579585+00:00",
+    "article_url": "https://blog.hatena.ne.jp/m15obayasi/myanmar-japan-info.hatenablog.com/atom/entry/14729835035346750364",
+    "sources": [
+      {
+        "title": "「Suicaのペンギン福袋 2027」は限定の新作グッズ7点入り！　送料無料でJREモール店にて本日から予約販売",
+        "url": "https://gourmet.watch.impress.co.jp/docs/news/fukubukuro/2160705.html"
+      },
+      {
+        "title": "八天堂「福袋2027」くりーむパンなど12個入りで送料込み“4000円”！　最大40個入りまで3種のセットを用意",
+        "url": "https://gourmet.watch.impress.co.jp/docs/news/fukubukuro/2160687.html"
+      },
+      {
+        "title": "【うちの福袋はここがスゴイ！】ウェンディーズ・ファーストキッチン「ハッピーバッグ2027」",
+        "url": "https://gourmet.watch.impress.co.jp/docs/news/fukubukuro/2159558.html"
+      }
+    ],
+    "topic": {
+      "id": "auto-b271b19224f98dcc",
+      "title_ja": "日本の年末年始のお得な買い物：福袋の選び方と注目商品（2027年版）",
+      "keywords": [
+        "福袋",
+        "Suicaのペンギン",
+        "八天堂",
+        "ウェンディーズ・ファーストキッチン",
+        "年末年始"
+      ],
+      "generated": true,
+      "kind": "trend",
+      "sources": [
+        {
+          "title": "「Suicaのペンギン福袋 2027」は限定の新作グッズ7点入り！　送料無料でJREモール店にて本日から予約販売",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/fukubukuro/2160705.html",
+          "published": "2026-12-01T01:54:52+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-01T02:09:54.202450+00:00"
+        },
+        {
+          "title": "八天堂「福袋2027」くりーむパンなど12個入りで送料込み“4000円”！　最大40個入りまで3種のセットを用意",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/fukubukuro/2160687.html",
+          "published": "2026-12-01T01:48:19+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-01T02:09:54.217379+00:00"
+        },
+        {
+          "title": "【うちの福袋はここがスゴイ！】ウェンディーズ・ファーストキッチン「ハッピーバッグ2027」",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/fukubukuro/2159558.html",
+          "published": "2026-12-01T01:30:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-01T02:09:54.571805+00:00"
+        }
+      ]
+    }
   }
 ]
