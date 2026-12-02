@@ -2121,5 +2121,50 @@
         }
       ]
     }
+  },
+  {
+    "id": "auto-00c1c80ed9eb0b57",
+    "topic_ja": "東京ディズニーリゾートの子供向けサロンにおける「パイレーツ」と「ナイト」の新衣装導入",
+    "title": "တိုကျိုဒီズニーリゾート (Tokyo Disney Resort) ၏ ကလေးများအတွက် \"パイレーツ\" (Pyrates) နှင့် \"ナイト\" (Knight) ဝတ်စုံသစ်များ မိတ်ဆက်ခြင်း",
+    "published_at": "2026-12-02T02:10:42.950552+00:00",
+    "article_url": "https://blog.hatena.ne.jp/m15obayasi/myanmar-japan-info.hatenablog.com/atom/entry/14729835035347285113",
+    "sources": [
+      {
+        "title": "ディズニーの子供向け変身サービスに「パイレーツ」「ナイト」衣装が追加。プリンセス以外も楽しめるように",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2160966.html"
+      },
+      {
+        "title": "ディズニーストア、お正月アイテム詳細発表。羊プーさんに毎年恒例のだるまや鏡餅、お飾りなど限定アイテムに熱視線",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2160902.html"
+      }
+    ],
+    "topic": {
+      "id": "auto-00c1c80ed9eb0b57",
+      "title_ja": "東京ディズニーリゾートの子供向けサロンにおける「パイレーツ」と「ナイト」の新衣装導入",
+      "keywords": [
+        "ビビディ・バビディ・ブティック",
+        "東京ディズニーリゾート",
+        "パイレーツ",
+        "ナイト"
+      ],
+      "generated": true,
+      "kind": "lifestyle",
+      "sources": [
+        {
+          "title": "ディズニーの子供向け変身サービスに「パイレーツ」「ナイト」衣装が追加。プリンセス以外も楽しめるように",
+          "url": "https://travel.watch.impress.co.jp/docs/news/2160966.html",
+          "published": "2026-12-01T21:00:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-02T02:10:24.436123+00:00"
+        },
+        {
+          "title": "ディズニーストア、お正月アイテム詳細発表。羊プーさんに毎年恒例のだるまや鏡餅、お飾りなど限定アイテムに熱視線",
+          "url": "https://travel.watch.impress.co.jp/docs/news/2160902.html",
+          "published": "2026-12-01T21:00:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-02T02:10:24.453223+00:00"
+        }
+      ]
+    }
   }
 ]
