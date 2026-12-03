@@ -2166,5 +2166,50 @@
         }
       ]
     }
+  },
+  {
+    "id": "auto-f9eec3bc04d86186",
+    "topic_ja": "ブラックフライデーセールで購入できる注目ガジェットとおすすめ家電",
+    "title": "ဂျပန်နိုင်ငံတွင် Black Friday (ဘလက်ဖရဒေး) ဆောင်းရာသီ အရောင်းမြှင့်တင်ပွဲအတွင်း ဝယ်ယူနိုင်သော လူကြိုက်များသည့် ပစ္စည်းများနှင့် အသုံးဝင်သော လျှပ်စစ်ပစ္စည်းများ အကြောင်း",
+    "published_at": "2026-12-03T02:11:40.026238+00:00",
+    "article_url": "https://blog.hatena.ne.jp/m15obayasi/myanmar-japan-info.hatenablog.com/atom/entry/14729835035347832424",
+    "sources": [
+      {
+        "title": "まだまだ続く「アマゾンブラックフライデー」の売れ筋製品 iPhoneやガジェットなど",
+        "url": "https://www.watch.impress.co.jp/docs/news/2161319.html"
+      },
+      {
+        "title": "デロンギのオイルヒーターがAmazonブラックフライデーで1万円台に。8～10畳向け、乾燥しづらい輻射熱暖房",
+        "url": "https://travel.watch.impress.co.jp/docs/news/pickup/2161374.html"
+      }
+    ],
+    "topic": {
+      "id": "auto-f9eec3bc04d86186",
+      "title_ja": "ブラックフライデーセールで購入できる注目ガジェットとおすすめ家電",
+      "keywords": [
+        "Amazonブラックフライデー",
+        "セール",
+        "家電",
+        "ガジェット"
+      ],
+      "generated": true,
+      "kind": "trend",
+      "sources": [
+        {
+          "title": "まだまだ続く「アマゾンブラックフライデー」の売れ筋製品 iPhoneやガジェットなど",
+          "url": "https://www.watch.impress.co.jp/docs/news/2161319.html",
+          "published": "2026-12-02T11:22:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-03T02:11:29.412437+00:00"
+        },
+        {
+          "title": "デロンギのオイルヒーターがAmazonブラックフライデーで1万円台に。8～10畳向け、乾燥しづらい輻射熱暖房",
+          "url": "https://travel.watch.impress.co.jp/docs/news/pickup/2161374.html",
+          "published": "2026-12-02T11:00:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-03T02:11:31.204721+00:00"
+        }
+      ]
+    }
   }
 ]
