@@ -2211,5 +2211,50 @@
         }
       ]
     }
+  },
+  {
+    "id": "auto-dbe998c803d933f7",
+    "topic_ja": "海外送金や金融サービスで問題となっている個人情報漏えいとセキュリティ対策の基本",
+    "title": "ဂျပန်နိုင်ငံတွင် ငွေကြေးဝန်ဆောင်မှုများနှင့် ကိုယ်ရေးအချက်အလက် လုံခြုံရေးဆိုင်ရာ သိကောင်းစရာများ",
+    "published_at": "2026-12-06T02:07:36.768248+00:00",
+    "article_url": "https://blog.hatena.ne.jp/m15obayasi/myanmar-japan-info.hatenablog.com/atom/entry/14729835035349521049",
+    "sources": [
+      {
+        "title": "楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ　本番データの例外手続きも取らず",
+        "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/"
+      },
+      {
+        "title": "楽天証券、情報漏えいの被害に補償へ　一律の見舞金は未定",
+        "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003742/"
+      }
+    ],
+    "topic": {
+      "id": "auto-dbe998c803d933f7",
+      "title_ja": "海外送金や金融サービスで問題となっている個人情報漏えいとセキュリティ対策の基本",
+      "keywords": [
+        "個人情報漏えい",
+        "不正アクセス",
+        "ステージング環境",
+        "セキュリティ対策"
+      ],
+      "generated": true,
+      "kind": "lifestyle",
+      "sources": [
+        {
+          "title": "楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ　本番データの例外手続きも取らず",
+          "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003740/",
+          "published": "2026-12-04T09:19:48+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-06T02:07:23.652711+00:00"
+        },
+        {
+          "title": "楽天証券、情報漏えいの被害に補償へ　一律の見舞金は未定",
+          "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003742/",
+          "published": "2026-12-04T09:48:16+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-06T02:07:23.619150+00:00"
+        }
+      ]
+    }
   }
 ]
