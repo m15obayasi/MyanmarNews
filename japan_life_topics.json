@@ -2256,5 +2256,62 @@
         }
       ]
     }
+  },
+  {
+    "id": "auto-d1415458ee3af8f1",
+    "topic_ja": "日本の飲食チェーンにおける年末限定のお得な割引キャンペーンとクーポン活用術",
+    "title": "ဂျပန်နိုင်ငံရှိ စားသောက်ဆိုင်များတွင် နှစ်ကုန်ပိုင်းအတွက် သက်သာသော လျှော့စျေးနှင့် ကူပွန်အသုံးပြုနည်း",
+    "published_at": "2026-12-07T02:07:29.555031+00:00",
+    "article_url": "https://blog.hatena.ne.jp/m15obayasi/myanmar-japan-info.hatenablog.com/atom/entry/14729835035350121812",
+    "sources": [
+      {
+        "title": "バーミヤン「半額クーポン祭り」で本格焼餃子329円→164円、生ビール549円→274円など12品が“半額”に！",
+        "url": "https://gourmet.watch.impress.co.jp/docs/news/2162372.html"
+      },
+      {
+        "title": "かつや、4日間限定！カツ丼が649円に！　ソースカツ丼/ロースカツ定食も対象「年末感謝祭」を実施",
+        "url": "https://gourmet.watch.impress.co.jp/docs/news/2162364.html"
+      },
+      {
+        "title": "ステーキガスト、一番人気の「みすじステーキ＆超粗びきステーキバーグ」が半額！　「半額クーポン」キャンペーン実施中",
+        "url": "https://gourmet.watch.impress.co.jp/docs/news/2162356.html"
+      }
+    ],
+    "topic": {
+      "id": "auto-d1415458ee3af8f1",
+      "title_ja": "日本の飲食チェーンにおける年末限定のお得な割引キャンペーンとクーポン活用術",
+      "keywords": [
+        "バーミヤン",
+        "半額クーポン",
+        "かつや",
+        "年末感謝祭",
+        "ステーキガスト"
+      ],
+      "generated": true,
+      "kind": "lifestyle",
+      "sources": [
+        {
+          "title": "バーミヤン「半額クーポン祭り」で本格焼餃子329円→164円、生ビール549円→274円など12品が“半額”に！",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2162372.html",
+          "published": "2026-12-07T01:37:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-07T02:07:16.418990+00:00"
+        },
+        {
+          "title": "かつや、4日間限定！カツ丼が649円に！　ソースカツ丼/ロースカツ定食も対象「年末感謝祭」を実施",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2162364.html",
+          "published": "2026-12-07T01:25:48+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-07T02:07:16.454167+00:00"
+        },
+        {
+          "title": "ステーキガスト、一番人気の「みすじステーキ＆超粗びきステーキバーグ」が半額！　「半額クーポン」キャンペーン実施中",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2162356.html",
+          "published": "2026-12-07T01:10:10+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-07T02:07:16.446100+00:00"
+        }
+      ]
+    }
   }
 ]
