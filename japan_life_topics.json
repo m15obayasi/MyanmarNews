@@ -2313,5 +2313,51 @@
         }
       ]
     }
+  },
+  {
+    "id": "auto-c53699f012d658a4",
+    "topic_ja": "JR東日本「Suicaのペンギン」卒業に向けた特別グリーティングと鉄道旅の計画",
+    "title": "JR東日本 Suica ၏ ပင်ဂွင်း (Suicaのペンギン) အထူးနှုတ်ဆက်ပွဲနှင့် မီးရထားခရီးစဉ်အစီအစဉ်",
+    "published_at": "2026-12-08T02:07:37.500654+00:00",
+    "article_url": "https://blog.hatena.ne.jp/m15obayasi/myanmar-japan-info.hatenablog.com/atom/entry/14729835035351853505",
+    "sources": [
+      {
+        "title": "Suicaのペンギン、カード券面から卒業　14駅で卒業イベント",
+        "url": "https://www.watch.impress.co.jp/docs/news/2162653.html"
+      },
+      {
+        "title": "「Suicaのペンギン」が東日本14駅を巡る特別グリーティング、1月16日から。「特別列車の旅」も抽選販売",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2162647.html"
+      }
+    ],
+    "topic": {
+      "id": "auto-c53699f012d658a4",
+      "title_ja": "JR東日本「Suicaのペンギン」卒業に向けた特別グリーティングと鉄道旅の計画",
+      "keywords": [
+        "Suicaのペンギン",
+        "JR東日本",
+        "特別グリーティング",
+        "特別列車",
+        "スタンプラリー"
+      ],
+      "generated": true,
+      "kind": "trend",
+      "sources": [
+        {
+          "title": "Suicaのペンギン、カード券面から卒業　14駅で卒業イベント",
+          "url": "https://www.watch.impress.co.jp/docs/news/2162653.html",
+          "published": "2026-12-07T15:06:16+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-08T02:07:18.569098+00:00"
+        },
+        {
+          "title": "「Suicaのペンギン」が東日本14駅を巡る特別グリーティング、1月16日から。「特別列車の旅」も抽選販売",
+          "url": "https://travel.watch.impress.co.jp/docs/news/2162647.html",
+          "published": "2026-12-07T21:00:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-08T02:07:20.337238+00:00"
+        }
+      ]
+    }
   }
 ]
