@@ -2359,5 +2359,46 @@
         }
       ]
     }
+  },
+  {
+    "id": "auto-92fbe8ac9b6431f1",
+    "topic_ja": "在留カードをなくしたときの再交付申請手続きと必要書類",
+    "title": "ဂျပန်နိုင်ငံတွင် 在留カード（ざいりゅうカード - Zairyu Card）ကို ပျောက်ဆုံးthewhen လျှောက်ထားရမည့် ပြန်လည်ထုတ်ပေးသည့် လုပ်ထုံးလုပ်နည်းများနှင့် လိုအပ်သောစာရွက်စာတမ်းများ",
+    "published_at": "2026-12-09T02:07:25.299063+00:00",
+    "article_url": "https://blog.hatena.ne.jp/m15obayasi/myanmar-japan-info.hatenablog.com/atom/entry/14729835035352309644",
+    "sources": [
+      {
+        "title": "生活・就労ガイドブック（出入国在留管理庁）",
+        "url": "https://www.moj.go.jp/isa/content/930004717.pdf"
+      },
+      {
+        "title": "紛失等による在留カードの再交付申請",
+        "url": "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri10_00010.html"
+      }
+    ],
+    "topic": {
+      "id": "auto-92fbe8ac9b6431f1",
+      "title_ja": "在留カードをなくしたときの再交付申請手続きと必要書類",
+      "keywords": [
+        "在留カード",
+        "再交付申請",
+        "紛失",
+        "出入国在留管理庁"
+      ],
+      "generated": true,
+      "kind": "administrative",
+      "sources": [
+        {
+          "title": "生活・就労ガイドブック（出入国在留管理庁）",
+          "url": "https://www.moj.go.jp/isa/content/930004717.pdf",
+          "fetched_at": "2026-12-09T02:07:11.793454+00:00"
+        },
+        {
+          "title": "紛失等による在留カードの再交付申請",
+          "url": "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri10_00010.html",
+          "fetched_at": "2026-12-09T02:07:08.498274+00:00"
+        }
+      ]
+    }
   }
 ]
