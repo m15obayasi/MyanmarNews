@@ -2400,5 +2400,50 @@
         }
       ]
     }
+  },
+  {
+    "id": "auto-d067139e8ce5df91",
+    "topic_ja": "日本の冬の季節イベント：極楽湯・RAKU SPAの「ゆず湯」とゆず譲渡キャンペーンの参加方法",
+    "title": "ဂျပန်နိုင်ငံ၏ ဆောင်းရာသီ ရိုးရာယဉ်ကျေးမှု- Gokurakuyu (極楽湯) နှင့် RAKU SPA ၏ \"Yuzuyu\" (ゆず湯) နှင့် Yuzuyu လွှဲပြောင်းပေးအပ်သည့် လှုပ်ရှားမှု",
+    "published_at": "2026-12-10T02:09:55.107443+00:00",
+    "article_url": "https://blog.hatena.ne.jp/m15obayasi/myanmar-japan-info.hatenablog.com/atom/entry/14729835035352761784",
+    "sources": [
+      {
+        "title": "極楽湯・RAKU SPA、地元の余ったゆず持参で入浴無料券プレゼント。体の芯から温まる冬至「ゆず湯」イベント",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2163287.html"
+      },
+      {
+        "title": "草津温泉 ホテル櫻井、1泊2食バイキングがセール対象に。源泉100％草津最大級の大浴場、湯畑まで徒歩9分",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2163386.html"
+      }
+    ],
+    "topic": {
+      "id": "auto-d067139e8ce5df91",
+      "title_ja": "日本の冬の季節イベント：極楽湯・RAKU SPAの「ゆず湯」とゆず譲渡キャンペーンの参加方法",
+      "keywords": [
+        "ゆず湯",
+        "冬至",
+        "極楽湯",
+        "入浴無料券"
+      ],
+      "generated": true,
+      "kind": "lifestyle",
+      "sources": [
+        {
+          "title": "極楽湯・RAKU SPA、地元の余ったゆず持参で入浴無料券プレゼント。体の芯から温まる冬至「ゆず湯」イベント",
+          "url": "https://travel.watch.impress.co.jp/docs/news/2163287.html",
+          "published": "2026-12-09T21:00:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-10T02:09:32.612210+00:00"
+        },
+        {
+          "title": "草津温泉 ホテル櫻井、1泊2食バイキングがセール対象に。源泉100％草津最大級の大浴場、湯畑まで徒歩9分",
+          "url": "https://travel.watch.impress.co.jp/docs/news/2163386.html",
+          "published": "2026-12-09T21:00:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-10T02:09:32.391436+00:00"
+        }
+      ]
+    }
   }
 ]
