@@ -2445,5 +2445,50 @@
         }
       ]
     }
+  },
+  {
+    "id": "auto-5aaa230ba15e842e",
+    "topic_ja": "最新生成AIモデル「GPT-6.3 Astra」の特徴と動画・音声理解機能の活用法",
+    "title": "နောက်ဆုံးပေါ် AI မော်ဒယ်အသစ် \"GPT-6.3 Astra\" ၏ ထူးခြားချက်များနှင့် ဗီဒီယို၊ အသံ နားလည်နိုင်စွမ်းကို အသုံးပြုပုံ",
+    "published_at": "2026-12-13T02:09:07.197256+00:00",
+    "article_url": "https://blog.hatena.ne.jp/m15obayasi/myanmar-japan-info.hatenablog.com/atom/entry/14729835035354208177",
+    "sources": [
+      {
+        "title": "OpenAI、最上位モデル「GPT‑6.3 Astra」　1日以上の自律動作、動画・音声を直接理解",
+        "url": "https://www.watch.impress.co.jp/docs/news/2164298.html"
+      },
+      {
+        "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+        "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/"
+      }
+    ],
+    "topic": {
+      "id": "auto-5aaa230ba15e842e",
+      "title_ja": "最新生成AIモデル「GPT-6.3 Astra」の特徴と動画・音声理解機能の活用法",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "音声理解",
+        "動画理解"
+      ],
+      "generated": true,
+      "kind": "trend",
+      "sources": [
+        {
+          "title": "OpenAI、最上位モデル「GPT‑6.3 Astra」　1日以上の自律動作、動画・音声を直接理解",
+          "url": "https://www.watch.impress.co.jp/docs/news/2164298.html",
+          "published": "2026-12-12T02:19:16+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-13T02:08:53.766704+00:00"
+        },
+        {
+          "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+          "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+          "published": "2026-12-12T00:26:31+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-13T02:08:56.208061+00:00"
+        }
+      ]
+    }
   }
 ]
