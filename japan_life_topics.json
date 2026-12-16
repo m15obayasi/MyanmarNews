@@ -2490,5 +2490,50 @@
         }
       ]
     }
+  },
+  {
+    "id": "auto-285582bba7eb45b8",
+    "topic_ja": "日本橋の首都高地下化と周辺エリアのウォーカブルシティの歩き方",
+    "title": "ဂျပန်တံတား (Nihonbashi - 日本橋) မြို့ပြဧရိယာနှင့် မြို့ပြလမ်းလျှောက် (Walkable City) လေ့လာရေးလမ်းညွှန်",
+    "published_at": "2026-12-16T02:07:20.957388+00:00",
+    "article_url": "https://blog.hatena.ne.jp/m15obayasi/myanmar-japan-info.hatenablog.com/atom/entry/14729835035355708381",
+    "sources": [
+      {
+        "title": "日本橋首都高地下化エリアを歩く　青空を取り戻すだけではない街の変容",
+        "url": "https://www.watch.impress.co.jp/docs/topic/2161353.html"
+      },
+      {
+        "title": "【井上孝司の「鉄道旅行のヒント」】ホームで電車を待つとき、通過列車を見送るとき、線路に人が立ち入ったとき……身の安全はどう守ればいい？",
+        "url": "https://travel.watch.impress.co.jp/docs/series/inoue/2164729.html"
+      }
+    ],
+    "topic": {
+      "id": "auto-285582bba7eb45b8",
+      "title_ja": "日本橋の首都高地下化と周辺エリアのウォーカブルシティの歩き方",
+      "keywords": [
+        "日本橋",
+        "首都高地下化",
+        "ウォーカブルシティ",
+        "大手町川端緑道"
+      ],
+      "generated": true,
+      "kind": "lifestyle",
+      "sources": [
+        {
+          "title": "日本橋首都高地下化エリアを歩く　青空を取り戻すだけではない街の変容",
+          "url": "https://www.watch.impress.co.jp/docs/topic/2161353.html",
+          "published": "2026-12-15T23:20:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-16T02:06:15.348009+00:00"
+        },
+        {
+          "title": "【井上孝司の「鉄道旅行のヒント」】ホームで電車を待つとき、通過列車を見送るとき、線路に人が立ち入ったとき……身の安全はどう守ればいい？",
+          "url": "https://travel.watch.impress.co.jp/docs/series/inoue/2164729.html",
+          "published": "2026-12-15T21:00:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-16T02:06:17.248754+00:00"
+        }
+      ]
+    }
   }
 ]
