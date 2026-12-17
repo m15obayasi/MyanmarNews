@@ -2535,5 +2535,50 @@
         }
       ]
     }
+  },
+  {
+    "id": "auto-887691d3179619f0",
+    "topic_ja": "日本の冬の期間限定グルメ：バーミヤンの「五目おこげ」と「五目海鮮おこげ」の楽しみ方",
+    "title": "ဂျပန်နိုင်ငံတွင် ဆောင်းတွင်းကာလအတွင်း စားသုံးနိုင်သော အရသာရှိသည့် အစားအစာများနှင့် ပတ်သက်၍ ဗားမီးယား (バーミヤン) စားသောက်ဆိုင်၏ ဆောင်းရာသီ ကန့်သတ်မီနူးအကြောင်းကို အောက်ပါအတိုင်း ဖော်ပြအပ်ပါသည်။",
+    "published_at": "2026-12-17T02:06:36.893667+00:00",
+    "article_url": "https://blog.hatena.ne.jp/m15obayasi/myanmar-japan-info.hatenablog.com/atom/entry/14729835035356262089",
+    "sources": [
+      {
+        "title": "バーミヤン、20万食販売した「おこげ」が冬限定で復活！　海鮮を増量した「五目海鮮おこげ」など2種を販売",
+        "url": "https://gourmet.watch.impress.co.jp/docs/news/2165509.html"
+      },
+      {
+        "title": "夢庵「うな重小天ぷら膳」が半額！「半額クーポン祭り」で追加。豆富豚チゲ/豚カレーうどん/ビールなども対象",
+        "url": "https://gourmet.watch.impress.co.jp/docs/news/2165502.html"
+      }
+    ],
+    "topic": {
+      "id": "auto-887691d3179619f0",
+      "title_ja": "日本の冬の期間限定グルメ：バーミヤンの「五目おこげ」と「五目海鮮おこげ」の楽しみ方",
+      "keywords": [
+        "バーミヤン",
+        "五目海鮮おこげ",
+        "五目おこげ",
+        "冬限定"
+      ],
+      "generated": true,
+      "kind": "lifestyle",
+      "sources": [
+        {
+          "title": "バーミヤン、20万食販売した「おこげ」が冬限定で復活！　海鮮を増量した「五目海鮮おこげ」など2種を販売",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2165509.html",
+          "published": "2026-12-17T01:30:20+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-17T02:06:18.540446+00:00"
+        },
+        {
+          "title": "夢庵「うな重小天ぷら膳」が半額！「半額クーポン祭り」で追加。豆富豚チゲ/豚カレーうどん/ビールなども対象",
+          "url": "https://gourmet.watch.impress.co.jp/docs/news/2165502.html",
+          "published": "2026-12-17T01:21:46+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-17T02:06:19.826488+00:00"
+        }
+      ]
+    }
   }
 ]
