@@ -2580,5 +2580,51 @@
         }
       ]
     }
+  },
+  {
+    "id": "auto-34aafb54d4c06f70",
+    "topic_ja": "MetaのパーソナルAIエージェント「Muse」のボイスモード活用法",
+    "title": "Meta ၏ ကိုယ်ပိုင် AI အေးဂျนต์ \"Muse\" ဗောက်စ်မုဒ် အသုံးပြုပုံလမ်းညွှန်",
+    "published_at": "2026-12-18T02:06:59.139416+00:00",
+    "article_url": "https://blog.hatena.ne.jp/m15obayasi/myanmar-japan-info.hatenablog.com/atom/entry/14729835035356757476",
+    "sources": [
+      {
+        "title": "Meta、Museのボイスモードを日本で開始　アバターが動き声も選べる",
+        "url": "https://www.watch.impress.co.jp/docs/news/2165890.html"
+      },
+      {
+        "title": "誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る",
+        "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/"
+      }
+    ],
+    "topic": {
+      "id": "auto-34aafb54d4c06f70",
+      "title_ja": "MetaのパーソナルAIエージェント「Muse」のボイスモード活用法",
+      "keywords": [
+        "Muse",
+        "ボイスモード",
+        "音声会話",
+        "Meta",
+        "AIエージェント"
+      ],
+      "generated": true,
+      "kind": "trend",
+      "sources": [
+        {
+          "title": "Meta、Museのボイスモードを日本で開始　アバターが動き声も選べる",
+          "url": "https://www.watch.impress.co.jp/docs/news/2165890.html",
+          "published": "2026-12-18T01:31:57+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-18T02:06:34.332150+00:00"
+        },
+        {
+          "title": "誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る",
+          "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
+          "published": "2026-12-17T23:00:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-18T02:06:36.191128+00:00"
+        }
+      ]
+    }
   }
 ]
