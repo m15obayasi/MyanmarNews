@@ -2716,5 +2716,51 @@
         }
       ]
     }
+  },
+  {
+    "id": "auto-6173386360af9259",
+    "topic_ja": "MetaのAIエージェント「Muse」の新機能「Interests Connector」とプライバシー管理",
+    "title": "Meta ၏ AI အေးဂျင့် \"Muse\" အသစ်ထွက်ရှိလာသည့် \"Interests Connector\" လုပ်ဆောင်ချက်နှင့် ကိုယ်ရေးကိုယ်တာလုံခြုံရေး စီမံခန့်ခွဲမှု",
+    "published_at": "2026-12-21T02:06:48.153101+00:00",
+    "article_url": "https://blog.hatena.ne.jp/m15obayasi/myanmar-japan-info.hatenablog.com/atom/entry/14729835035358243195",
+    "sources": [
+      {
+        "title": "Meta、AIエージェント「Muse」の会話を広告やおすすめに活用へ",
+        "url": "https://www.watch.impress.co.jp/docs/news/2166381.html"
+      },
+      {
+        "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性",
+        "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/"
+      }
+    ],
+    "topic": {
+      "id": "auto-6173386360af9259",
+      "title_ja": "MetaのAIエージェント「Muse」の新機能「Interests Connector」とプライバシー管理",
+      "keywords": [
+        "Meta",
+        "AIエージェント",
+        "Muse",
+        "Interests Connector",
+        "広告活用"
+      ],
+      "generated": true,
+      "kind": "trend",
+      "sources": [
+        {
+          "title": "Meta、AIエージェント「Muse」の会話を広告やおすすめに活用へ",
+          "url": "https://www.watch.impress.co.jp/docs/news/2166381.html",
+          "published": "2026-12-21T01:22:54+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-21T02:06:30.347999+00:00"
+        },
+        {
+          "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性",
+          "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+          "published": "2026-12-20T22:25:27+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-21T02:06:33.193718+00:00"
+        }
+      ]
+    }
   }
 ]
