@@ -2808,5 +2808,50 @@
         }
       ]
     }
+  },
+  {
+    "id": "auto-5971b73570c006b0",
+    "topic_ja": "年末年始の高速道路における渋滞予測と休日割引の注意点",
+    "title": "ဂျပန်နိုင်ငံ၏ နှစ်သစ်ကူးကာလ အမြန်လမ်းမကြီးများတွင် မော်တော်ယာဉ်ကြပ်တည်းမှု ခန့်မှန်းချက်နှင့် အားလပ်ရက် အထူးလျှော့ဈေးဆိုင်ရာ သတိပြုရန်အချက်များ",
+    "published_at": "2026-12-24T02:07:36.746214+00:00",
+    "article_url": "https://blog.hatena.ne.jp/m15obayasi/myanmar-japan-info.hatenablog.com/atom/entry/14729835035359673761",
+    "sources": [
+      {
+        "title": "年末年始の高速道路、年内は25日と30日がピーク　年初は1月2日",
+        "url": "https://www.watch.impress.co.jp/docs/topic/2166209.html"
+      },
+      {
+        "title": "氷川神社の2027年初詣、大晦日～三が日は大宮駅付近から交通規制。元日0時から授与所など開設、露店170店も",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2167481.html"
+      }
+    ],
+    "topic": {
+      "id": "auto-5971b73570c006b0",
+      "title_ja": "年末年始の高速道路における渋滞予測と休日割引の注意点",
+      "keywords": [
+        "渋滞予測",
+        "高速道路",
+        "年末年始",
+        "休日割引"
+      ],
+      "generated": true,
+      "kind": "trend",
+      "sources": [
+        {
+          "title": "年末年始の高速道路、年内は25日と30日がピーク　年初は1月2日",
+          "url": "https://www.watch.impress.co.jp/docs/topic/2166209.html",
+          "published": "2026-12-24T01:00:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-24T02:06:30.647863+00:00"
+        },
+        {
+          "title": "氷川神社の2027年初詣、大晦日～三が日は大宮駅付近から交通規制。元日0時から授与所など開設、露店170店も",
+          "url": "https://travel.watch.impress.co.jp/docs/news/2167481.html",
+          "published": "2026-12-23T21:00:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-24T02:06:32.673581+00:00"
+        }
+      ]
+    }
   }
 ]
