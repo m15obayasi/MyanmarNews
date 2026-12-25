@@ -2853,5 +2853,49 @@
         }
       ]
     }
+  },
+  {
+    "id": "auto-1067cbc547ad4968",
+    "topic_ja": "年末年始の新幹線「のぞみ」全席指定席の利用ガイドと注意点",
+    "title": "ဂျပန်နိုင်ငံတွင် နှစ်သစ်ကူးကာလ Shinkansen (ရှင်ခန်ဆန်) ရထားဖြင့် ခရီးသွားမည့် မြန်မာနိုင်ငံသားများအတွက် Nozomi (နိုဇိုမီ) ရထားကို ထိုင်ခုံအမျိုးအစား အပြည့်အစုံ ကြိုတင်မှာယူရမည့်စနစ်နှင့် သတိပြုရမည့်အချက်များကို အောက်ပါအတိုင်း တင်ပြအပ်ပါသည်။",
+    "published_at": "2026-12-25T02:07:04.956140+00:00",
+    "article_url": "https://blog.hatena.ne.jp/m15obayasi/myanmar-japan-info.hatenablog.com/atom/entry/14729835035360226238",
+    "sources": [
+      {
+        "title": "今日から新幹線「のぞみ」自由席なし。年末年始は全席指定、1月5日まで",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2166984.html"
+      },
+      {
+        "title": "生活・就労ガイドブック（出入国在留管理庁）",
+        "url": "https://www.moj.go.jp/isa/content/930004717.pdf"
+      }
+    ],
+    "topic": {
+      "id": "auto-1067cbc547ad4968",
+      "title_ja": "年末年始の新幹線「のぞみ」全席指定席の利用ガイドと注意点",
+      "keywords": [
+        "のぞみ",
+        "全席指定席",
+        "年末年始",
+        "新幹線",
+        "自由席特急券"
+      ],
+      "generated": true,
+      "kind": "trend",
+      "sources": [
+        {
+          "title": "今日から新幹線「のぞみ」自由席なし。年末年始は全席指定、1月5日まで",
+          "url": "https://travel.watch.impress.co.jp/docs/news/2166984.html",
+          "published": "2026-12-24T21:00:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-25T02:06:47.780799+00:00"
+        },
+        {
+          "title": "生活・就労ガイドブック（出入国在留管理庁）",
+          "url": "https://www.moj.go.jp/isa/content/930004717.pdf",
+          "fetched_at": "2026-12-25T02:06:43.981263+00:00"
+        }
+      ]
+    }
   }
 ]
