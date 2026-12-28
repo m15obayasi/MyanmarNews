@@ -2943,5 +2943,51 @@
         }
       ]
     }
+  },
+  {
+    "id": "auto-84282710383e028c",
+    "topic_ja": "年末年始の帰省や旅行におけるペット同伴の鉄道利用ルールと「手回り品きっぷ」の購入方法",
+    "title": "ဂျပန်နိုင်ငံတွင် 年末年始（ねんまつねんし - နှစ်သစ်ကူးကာလ）၏ အိမ်မွေးတိရစ္ဆာန်များနှင့်အတူ ရထားစီးခြင်းဆိုင်ရာ စည်းမျဉ်းများနှင့် လက်မှတ်ဝယ်ယူနည်း",
+    "published_at": "2026-12-28T02:07:37.221888+00:00",
+    "article_url": "https://blog.hatena.ne.jp/m15obayasi/myanmar-japan-info.hatenablog.com/atom/entry/14729835035361899890",
+    "sources": [
+      {
+        "title": "ペット同伴で電車に乗るときは「手回り品きっぷ」購入を。年末年始の帰省に備えよう",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2166996.html"
+      },
+      {
+        "title": "そのスーツケース大丈夫？　新幹線の「特大荷物」持ち込みは専用スペースつき座席の予約必須",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2167046.html"
+      }
+    ],
+    "topic": {
+      "id": "auto-84282710383e028c",
+      "title_ja": "年末年始の帰省や旅行におけるペット同伴の鉄道利用ルールと「手回り品きっぷ」の購入方法",
+      "keywords": [
+        "ペット",
+        "手回り品きっぷ",
+        "JR",
+        "ケース",
+        "旅行"
+      ],
+      "generated": true,
+      "kind": "lifestyle",
+      "sources": [
+        {
+          "title": "ペット同伴で電車に乗るときは「手回り品きっぷ」購入を。年末年始の帰省に備えよう",
+          "url": "https://travel.watch.impress.co.jp/docs/news/2166996.html",
+          "published": "2026-12-27T21:00:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-28T02:07:10.142647+00:00"
+        },
+        {
+          "title": "そのスーツケース大丈夫？　新幹線の「特大荷物」持ち込みは専用スペースつき座席の予約必須",
+          "url": "https://travel.watch.impress.co.jp/docs/news/2167046.html",
+          "published": "2026-12-27T21:00:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-28T02:07:10.152925+00:00"
+        }
+      ]
+    }
   }
 ]
