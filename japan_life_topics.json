@@ -3034,5 +3034,51 @@
         }
       ]
     }
+  },
+  {
+    "id": "auto-5044d67b6fc35bbd",
+    "topic_ja": "日本の交通機関における年末年始の交通規制と初詣の混雑対策",
+    "title": "ဂျပန်နိုင်ငံရှိ နှစ်သစ်ကူးကာလ သွားလာရေးကန့်သတ်ချက်များနှင့် ဘုရားကျောင်းများ လူစည်ကားမှုအတွက် ကြိုတင်ပြင်ဆင်ခြင်း",
+    "published_at": "2026-12-31T02:07:08.403429+00:00",
+    "article_url": "https://blog.hatena.ne.jp/m15obayasi/myanmar-japan-info.hatenablog.com/atom/entry/14729835035363623253",
+    "sources": [
+      {
+        "title": "年末年始の都内通行止め26-27　渋谷・原宿・浅草・皇居・箱根駅伝",
+        "url": "https://www.watch.impress.co.jp/docs/topic/2168623.html"
+      },
+      {
+        "title": "2027年初詣、参拝者数の多い「全国の寺社10か所」まとめ。交通規制＆臨時ダイヤも要チェック！",
+        "url": "https://travel.watch.impress.co.jp/docs/news/2168774.html"
+      }
+    ],
+    "topic": {
+      "id": "auto-5044d67b6fc35bbd",
+      "title_ja": "日本の交通機関における年末年始の交通規制と初詣の混雑対策",
+      "keywords": [
+        "年末年始",
+        "交通規制",
+        "初詣",
+        "渋滞予測",
+        "公共交通機関"
+      ],
+      "generated": true,
+      "kind": "trend",
+      "sources": [
+        {
+          "title": "年末年始の都内通行止め26-27　渋谷・原宿・浅草・皇居・箱根駅伝",
+          "url": "https://www.watch.impress.co.jp/docs/topic/2168623.html",
+          "published": "2026-12-30T00:00:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-31T02:06:51.390734+00:00"
+        },
+        {
+          "title": "2027年初詣、参拝者数の多い「全国の寺社10か所」まとめ。交通規制＆臨時ダイヤも要チェック！",
+          "url": "https://travel.watch.impress.co.jp/docs/news/2168774.html",
+          "published": "2026-12-30T23:00:00+00:00",
+          "discovery": "publisher-feed",
+          "fetched_at": "2026-12-31T02:06:53.153204+00:00"
+        }
+      ]
+    }
   }
 ]
