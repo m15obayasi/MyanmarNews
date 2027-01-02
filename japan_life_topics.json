@@ -3121,5 +3121,46 @@
         }
       ]
     }
+  },
+  {
+    "id": "auto-90fbb646ae5152ba",
+    "topic_ja": "外国人従業員が日本で働くための健康保険・厚生年金保険の加入手続き",
+    "title": "ဂျပန်နိုင်ငံတွင် အလုပ်လုပ်ကိုင်နေသော နိုင်ငံခြားသားများအတွက် ကျန်းမာရေးအာမခံနှင့် 厚生年金保険（こうせいねんきんほけん） ဝင်ရောက်ခြင်းဆိုင်ရာ လုပ်ထုံးလုပ်နည်းများ",
+    "published_at": "2027-01-02T02:06:25.590214+00:00",
+    "article_url": "https://blog.hatena.ne.jp/m15obayasi/myanmar-japan-info.hatenablog.com/atom/entry/14729835035365131317",
+    "sources": [
+      {
+        "title": "生活・就労ガイドブック（出入国在留管理庁）",
+        "url": "https://www.moj.go.jp/isa/content/930004717.pdf"
+      },
+      {
+        "title": "外国人従業員を雇用したときの手続き",
+        "url": "https://www.nenkin.go.jp/service/kounen/tekiyo/hihokensha1/gaikokujinkoyou.html"
+      }
+    ],
+    "topic": {
+      "id": "auto-90fbb646ae5152ba",
+      "title_ja": "外国人従業員が日本で働くための健康保険・厚生年金保険の加入手続き",
+      "keywords": [
+        "健康保険",
+        "厚生年金保険",
+        "外国人従業員",
+        "日本年金機構"
+      ],
+      "generated": true,
+      "kind": "administrative",
+      "sources": [
+        {
+          "title": "生活・就労ガイドブック（出入国在留管理庁）",
+          "url": "https://www.moj.go.jp/isa/content/930004717.pdf",
+          "fetched_at": "2027-01-02T02:06:09.074290+00:00"
+        },
+        {
+          "title": "外国人従業員を雇用したときの手続き",
+          "url": "https://www.nenkin.go.jp/service/kounen/tekiyo/hihokensha1/gaikokujinkoyou.html",
+          "fetched_at": "2027-01-02T02:06:06.192401+00:00"
+        }
+      ]
+    }
   }
 ]
